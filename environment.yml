@@ -1,0 +1,11 @@
+# conda env create -f environment.yml && conda activate cap
+# Policy dependencies only. setup_env.sh conda also creates the locked engine/runner environments.
+name: cap
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements-policy.txt
+      - uv

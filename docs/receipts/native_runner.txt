@@ -1,0 +1,15 @@
+note: this harness drives an already-running policy. Only `python -m practice run` (contestants/PRACTICE.md) runs it in the published image with the judged mounts and checks.
+waiting for policy /healthz and /readyz ...
+warmup act 1/3
+warmup act 2/3
+warmup act 3/3
+  task                     seed  result            steps   points  notes
+  bolt_to_tray                0  success             136   106.41  precision 100%
+  bolt_and_nut_to_fixture     0  success             313    94.39  precision 100%
+Public task means:
+  bolt_to_tray              106.41 pts
+  bolt_and_nut_to_fixture    94.39 pts
+/act timing:
+  /act calls    132 calls, p50 3.1 ms, p95 54.7 ms, max 152.9 ms
+  /act per rep  median 0.6 s, max 0.9 s of the 90 s judged budget (2 repetitions)
+VERDICT: public mean 100.40 pts · 2 repetitions · 0 with clamps · 0 safety notices

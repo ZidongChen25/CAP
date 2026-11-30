@@ -1,0 +1,298 @@
+{
+  "reference": "80983a39049668945f4b840c7a58f8dae053d1a8",
+  "comments_source": "ababd92:cap_policy/policy/; d722ea4:policy/",
+  "files": [
+    {
+      "path": "policy/__init__.py",
+      "ast_sha256": "282128a9d0d971849f608d8f394679fe3e38b141e2c201d56a4dd71c3aa91579",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/geo_ik_policy.py",
+      "ast_sha256": "93fb6656f0cdc9e86d1433fa79514f0313f786f51a2adbbc6c4d30e1ca9dc167",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/geometry.py",
+      "ast_sha256": "a68bea51b5491ade6dc929d5b70ec4e09690e1ac3e824962d5dc5904a114bf2a",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/instruction.py",
+      "ast_sha256": "51a246ad6845d664d5abb12b9d4ea3213c46669aee9df0ffca05c958e54d2f3e",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/kinematics.py",
+      "ast_sha256": "a664a6f9af1225ae2bfab98f408c3cff959e93abe3fc7070ae61482724d2be39",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/lang_order.py",
+      "ast_sha256": "26f07c4d144be3daa10e205409e9cb6b88f9f4d755058ba2e7d31fbc92e58a91",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/lang_order_net.py",
+      "ast_sha256": "76805972c6f05eefe1b850a43f24386a92e540ccf842ed608475ee5afb92bab0",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/llm_grounder.py",
+      "ast_sha256": "7cff417bb49bd09ba66e8d355580ea3028d4378b2835df5d07d3e5803f87a68a",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/motion.py",
+      "ast_sha256": "4d9417803cadd1d22ce797a8570b413a4248ff723202f6d809b0b12e638bd650",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/perception.py",
+      "ast_sha256": "e4ab5200c56c1320c19b732fc12342e256f272662556d9c1b7b04c5e253d8872",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/perception_convnext.py",
+      "ast_sha256": "6ef47873984d26c497545baf2967646c3ec752cc097bb1ecf1226f1cd6a59b84",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/perception_convnext_net.py",
+      "ast_sha256": "2f10a87d4cbda62b860ec6757a1df97bb97b62eb49bccce3744b8b77ef6cfe29",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/perception_net.py",
+      "ast_sha256": "4a139e4277f08f208e97da9bf1bd5c50a5c541505e6695fc8d21e57e866259ad",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/planner.py",
+      "ast_sha256": "713cd4f4d906a2c9cc80ae79ce2b8257b62156449ce1ee9e8aba8c758b6c94da",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/scene.py",
+      "ast_sha256": "150dedde2d82dc86029827ab1ac6fa41cee72793ac6e4206c4518bf511dbbe52",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/vision.py",
+      "ast_sha256": "bb8b09b256b41ffcc8dead797a71ca0f688c1f9efa553a4be94f9c6461a80c84",
+      "restored_comments": true
+    },
+    {
+      "path": "policy/vision_perceiver.py",
+      "ast_sha256": "26c9a96f6ce6d62fd3b4aa35ca4cd5e88f50f82345aa78eb9afdc2f404a49277",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/__init__.py",
+      "ast_sha256": "0b783ae2dd0964c989a1126126c69bd795ab378acb518d9a6de5332dde297940",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/backbones.py",
+      "ast_sha256": "2f1569589dc7aae5862869cf446f710e26a0f96a67352f5b7a1809dade05e3ca",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/bolt_alignment.py",
+      "ast_sha256": "2014c25a7557ac1d47fff8e96719d1adfb186a4a40bd332c04ca072276947144",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/edge_orientation.py",
+      "ast_sha256": "2b021781d24efbf2da1930f59c20c1b5b5b5789a31b6a43f91f2343786915ba5",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/entry.py",
+      "ast_sha256": "1c86d9a7e9e1eae907884c3a02736e585c2c422085dedbb54dee845c30b5669a",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/geo_ik_policy.py",
+      "ast_sha256": "a370ad2b3f2135de8bc668c1fc689a065d3ba09c8f691bbe14a8b9c927be0a62",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/geometry.py",
+      "ast_sha256": "eb9edf63fad8c2e7ba5e1f5835fbc464d90b39917f34d7689d3f226b773d9b66",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/goal_difference.py",
+      "ast_sha256": "d8d215c0374e6628479c6fc726b1c0b76e4741fd5c72ff701ad6aafd6d4f1965",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/grasp_size.py",
+      "ast_sha256": "561e183603e6732cffdea2f754cb7d12f05101ea4fb799963206ba7534b69325",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/instruction.py",
+      "ast_sha256": "0bb44699b2f6f53e80068bc96b64d3ee655ea627ece7b2616b9cd1fb01da2d87",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/kinematics.py",
+      "ast_sha256": "3772c153710e8b0ddf122e296b02a26684b4376244ec5a34e395328a98be4300",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/lang_order.py",
+      "ast_sha256": "f5078d7b2cb372c7d14c0038375e19ed16caab55569cb807c90259798aeeaf61",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/lang_order_net.py",
+      "ast_sha256": "76805972c6f05eefe1b850a43f24386a92e540ccf842ed608475ee5afb92bab0",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/llm_grounder.py",
+      "ast_sha256": "c77fb0cd778aa672ce35389b0a5e80103970079b899b4155081345761ce216a6",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/motion.py",
+      "ast_sha256": "96ea282981abfa4dc754ad731b2c53a9454eef3770c66f343d00fe6e3007676c",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/nut_alignment.py",
+      "ast_sha256": "535c81a2f5e616750fa16c23b229c2696350c3458a0e9831159ac95b92be43bc",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/nut_metric.py",
+      "ast_sha256": "0de3fd02776a4e26d85a11f1bf1a978174e31e0d94522e8278a160c6052dae89",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/perception.py",
+      "ast_sha256": "4b98f4f0d080694273d8a3977df762a5efe17756096d9a8180c8607848400bc0",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/perception_convnext.py",
+      "ast_sha256": "fa5ae6868f16a950b732ed5c831f7a780190c8d62b322d0e9aa2fe535a46cb32",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/perception_convnext_net.py",
+      "ast_sha256": "05730de63630f62da741fe7eafc93c13f503c84f28dfc792c714a37f2b28ebc2",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/perception_net.py",
+      "ast_sha256": "a702d5f9657af5cc61e3a114f6e69f5c51d43193fc95f6873fbad2ade7e0a59c",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/placement_check.py",
+      "ast_sha256": "603f6c7c2239040970811f25389a67c188bd3dab25da0af5a5e2d6273d5e6983",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/planner.py",
+      "ast_sha256": "765b474e68b5846de564db5e140695b1be36c70917d63f17ed51e9ac2231bf7a",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/real_camera.py",
+      "ast_sha256": "da992f79cbe28bcdefc7b4e9c3f4fe9ad86d1b2e9c1a758791330fdb7062c1b9",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/scene.py",
+      "ast_sha256": "f4dc3fdd898313e488e6a9a4a77a8c2e2ef2adadf70497bad646452596d23b8c",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/spatial_instruction.py",
+      "ast_sha256": "e443375015b4f2f39126e0a06d3ba76601e7d15dd1d597f976753e65be4f81d5",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/sweep_guard.py",
+      "ast_sha256": "12218d42ba69b399405a6492c325e9761984f0b94eec0693df0992ac4d5e021d",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/vision.py",
+      "ast_sha256": "fb2ffbb1a499789fe2242fb65d830170f386aaea9a19720d3f36482b2b268e1b",
+      "restored_comments": true
+    },
+    {
+      "path": "policy13/vision_perceiver.py",
+      "ast_sha256": "5d9b3e25e6ba33d3ac7de28945dd94fec8eab57c24c00c4cccdf1f8df22aa643",
+      "restored_comments": true
+    },
+    {
+      "path": "router.py",
+      "ast_sha256": "f4ae21f3b6367db2b55beac53c7a60a7fec67cb8c80b9565680a5c5242b4d436",
+      "restored_comments": false
+    }
+  ],
+  "data": [
+    {
+      "path": "policy/data/fixture_v3.json",
+      "sha256": "6a192774f63f784df10b5a874ab9a850e1b9231057456bc61af8d7786709c0ec"
+    },
+    {
+      "path": "policy/data/gripper_table.json",
+      "sha256": "2c1d3e194be3a5ab4f6bbddba4947483f19fb03c25230f5967cd9bab5559bd90"
+    },
+    {
+      "path": "policy/data/kit.json",
+      "sha256": "fb5f3e12b1da0bf4a35fc07d26ff78751b0a82beb1f712c683dec314db1fbae8"
+    },
+    {
+      "path": "policy/data/side_cameras.json",
+      "sha256": "fe0112103eb12ff9644a2c07a608ae30aeed80e21fcdd7c571eba08d576853dd"
+    },
+    {
+      "path": "policy13/data/fixture_v3.json",
+      "sha256": "14e668507c68a6ae8d18ebea1c829b699db37c90c32d09b12749ec8e22b3da65"
+    },
+    {
+      "path": "policy13/data/gripper_hull.json",
+      "sha256": "61f5983c36e268dceb38dca54f3accf8cb1f1b6c043ffef20ba607218d37dc04"
+    },
+    {
+      "path": "policy13/data/gripper_table.json",
+      "sha256": "2c1d3e194be3a5ab4f6bbddba4947483f19fb03c25230f5967cd9bab5559bd90"
+    },
+    {
+      "path": "policy13/data/held_bias.json",
+      "sha256": "2d4f3ef1cef56c7cde7dc9b70d5d5c6819ccfd4cde0b36251f9438dce488cb32"
+    },
+    {
+      "path": "policy13/data/kit.json",
+      "sha256": "fb5f3e12b1da0bf4a35fc07d26ff78751b0a82beb1f712c683dec314db1fbae8"
+    },
+    {
+      "path": "policy13/data/side_cameras.json",
+      "sha256": "fe0112103eb12ff9644a2c07a608ae30aeed80e21fcdd7c571eba08d576853dd"
+    },
+    {
+      "path": "policy13/data/ur12e_side_cameras.json",
+      "sha256": "e248df416bb94c23c5883a718a117e521d7dbc5ef652deb1e816335b0f7cfe4c"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "f89c65b0b4f85038f4ca5ba12d949dfccc5951731199c9c665523a72d58bf1bd"
+    }
+  ],
+  "normalization": "Canonical JSON of every AST node type and field, excluding location attributes; remove leading string docstrings in modules, classes and functions only. Stable across Python 3.12 and 3.13.",
+  "restoration_notes": [
+    "policy13/entry.py comes from ababd92:cap_policy/policy/geo_ik_policy.py; preserve the submitted compatibility import in policy13/geo_ik_policy.py.",
+    "Retain submitted pass in policy13/planner.py:NoClearPath after restoring its docstring.",
+    "Exactly two submitted weight-path adaptations: entry.weights_dir includes b3; InstructionOrderer uses weights_dir.parent / lang_llm.",
+    "Router documentation updated; its historical loader tuples remain unchanged for strict AST parity."
+  ]
+}

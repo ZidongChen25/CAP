@@ -1,0 +1,1086 @@
+{
+  "archive": "reality-check-contestant-pack.zip",
+  "archive_sha256": "49dded1cc90942f04729fe1a031d79a695dccb7dfc802619c9aed1c1e289ff7d",
+  "files": [
+    {
+      "path": "engine/.dockerignore",
+      "sha256": "50be402cf32da3267e4416bd21555a87adad551ecdeb45e2699ba760ee72c33e"
+    },
+    {
+      "path": "engine/.python-version",
+      "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93"
+    },
+    {
+      "path": "engine/Dockerfile",
+      "sha256": "4e8eaee5b326303043f04fa3142e84df388fd4b277c9bc58f108f8606e42a0c2"
+    },
+    {
+      "path": "engine/docker-entrypoint.sh",
+      "sha256": "d0e383247baa03bb28d1a784e0f30913f570a1600f198c76f1717373caaf7c27"
+    },
+    {
+      "path": "engine/pyproject.toml",
+      "sha256": "e17f1b926e7cf48a7af5568c64108923a6037c788e494f91e9a7ad232e0d2124"
+    },
+    {
+      "path": "engine/rc_engine/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "engine/rc_engine/__main__.py",
+      "sha256": "a9b2ad43790cf04b7e3acb5f6eba7bba5eda9b31a90d3136f384d962eb8f5df9"
+    },
+    {
+      "path": "engine/rc_engine/arm_limits.py",
+      "sha256": "e0ac63cdb2af23da8cfa9473d37aef0eeaea07603fa0eb4192f4122f7fee6f8b"
+    },
+    {
+      "path": "engine/rc_engine/assets/cell/cell.json",
+      "sha256": "442c1cadf056b73d5559da7e6b57bd6029d2825be5df68524666da3473d6d86d"
+    },
+    {
+      "path": "engine/rc_engine/assets/cell/scan_measurements.json",
+      "sha256": "e2f2151754ce24d11b23e9a62fb36a049095e44c7089be42402fafec7636128d"
+    },
+    {
+      "path": "engine/rc_engine/assets/cell/tabletop.png",
+      "sha256": "32bd56ea7acc17422eac04561be128bcf9c902e574c0ac7a2443405362b6147e"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/VENDORED.md",
+      "sha256": "282603fd16367e55769315d6b4cf5617460e78be098a7f42ee72f5311ed12085"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/bolt_m16x50.obj",
+      "sha256": "2555d4726e1ac47f452f9f69f017cf2073d4aa3da2642d24ee9a9c5621322b09"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/bolt_m24x70.obj",
+      "sha256": "a35b9e4b92195ee52a942821f4a2a7a4c062cbc98177aa438d9440420dc9f4d3"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/bolt_m30x100.obj",
+      "sha256": "7723fedd1508eb29d0489e84d60469e4f1193773fa8c3d068de60e2d81edec59"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/manifest.json",
+      "sha256": "cdb48a9481a2f98987830fb924e753708b259a97521ee1e995b461c01996b4db"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m12.obj",
+      "sha256": "4422051c1b3990ae4ced94822e137bb7bfc4b46be619a1d05c7ceac9fe81bc83"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m12_hull.obj",
+      "sha256": "fb9f9657b872a276fde0c36d8269cf88c44f34293b7e8351ba93514c6f296a6d"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m16.obj",
+      "sha256": "1b4cbce3f69fa27da190dc7cf7ed8e1d49c3768e1fd22163f2c40f5f9fe4bdd7"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m16_hull.obj",
+      "sha256": "eb7607ba8720c024fe1f779edf30618c6a2b254d844381d9f996955429b3c21e"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m20.obj",
+      "sha256": "58e9197ac10c2d9b37c5e3ec38be5b032dd1903d7657c25a69ad011c9efcde6b"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m20_hull.obj",
+      "sha256": "a9a4ba92090a11b8008de1e4723a81daf6a1426e768843faddc1cd0be187bb42"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m24.obj",
+      "sha256": "15c58a6cd7453b8905115464abc5cb5086a6b6cb2c29904e9102afed2514b769"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m24_hull.obj",
+      "sha256": "31c658193ed8a5dc53cfb0cf14978b8642f40d6ca837a392b6a140359e586e07"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m30.obj",
+      "sha256": "86b36b8e9f3bf3ce7a9e9fe36f7620ef57d295e4a4e7b0895a55bfefc0370c0b"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m30_hull.obj",
+      "sha256": "23fa22aef670cbb11d365ac1a65f5cc5fb36d25c40cfcb9e3b56e936a6ad1164"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m36.obj",
+      "sha256": "29492d6e690539b8890ee7db477dc5ea9349f6b08e42ff08a039015abed06d44"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/nut_m36_hull.obj",
+      "sha256": "4200db46dbbbae4e83d97c76aee061616a516ac4dcce8ce7970eba19dfaed3f6"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/washer_m12.obj",
+      "sha256": "0b0a1b93c119d3c5abf766111bfe972ba73137eff592587f5de6d70fb0a7c452"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/washer_m16.obj",
+      "sha256": "03fee0ecf02d94956837ce8a5f2e2c0bb1fdb311892ff5114efe5791a5b15b38"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/washer_m20.obj",
+      "sha256": "09ca586893a1167a4526bfb1ad4c91e15cf959296c5108409ed4b00b32b05afa"
+    },
+    {
+      "path": "engine/rc_engine/assets/fasteners/washer_m33.obj",
+      "sha256": "14609b70108d134854dd2a807d614d9e1f36e351c2fae0c103e81701323777c8"
+    },
+    {
+      "path": "engine/rc_engine/assets/fixture/VENDORED.md",
+      "sha256": "870ffbebc6ca790e993580f7448eccd132c67428ac6d4d577edf0588c0b5005a"
+    },
+    {
+      "path": "engine/rc_engine/assets/fixture/fixture_body.stl",
+      "sha256": "05728a4d65df055b5520374b075770ab8d0ae3d37cb815a389078dfa24c42296"
+    },
+    {
+      "path": "engine/rc_engine/assets/fixture/fixture_text.stl",
+      "sha256": "964bd173540894b943d847066bd47aa7f98bd30b40143b4e262c5a06ff47c37f"
+    },
+    {
+      "path": "engine/rc_engine/assets/fixture/fixture_v3.json",
+      "sha256": "14e668507c68a6ae8d18ebea1c829b699db37c90c32d09b12749ec8e22b3da65"
+    },
+    {
+      "path": "engine/rc_engine/assets/fixture/source/build_fixture.py",
+      "sha256": "afdf97189008fb387f4b173953d07a1d22cee2bfef197a73178689518f9544f3"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/LICENSE",
+      "sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/VENDORED.md",
+      "sha256": "5964184ee0554c9347c30c3cc327250d5017ff923053144385eb97865f8071cd"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/bottle.xml",
+      "sha256": "aa724e4080db8bf0bfbf917d047fad952f8bcf50f205310d4bbf5eed66b06d70"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/bread.xml",
+      "sha256": "76fe60dca2a2c0c0b90dface8b8eb6494592159738cd7f35ea144f79a4d1c051"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/can.xml",
+      "sha256": "c9401545f5e9b621d957e75432b0fc551ab94de96cd41833604080d0c16889a1"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/cereal.xml",
+      "sha256": "7c536733045ee6b544a1da0e3fffe92aee97dad67d2b2e97194fe9ff75f0994e"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/meshes/bottle.stl",
+      "sha256": "f2b6ca097b2d0d43b255fe3d605c8628117459b1d7369220ddf62ced5e84d962"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/meshes/bread.stl",
+      "sha256": "7c6646bcf9ec086d972d4d89141e8bb8081f14170306376bae59d3be59a6ace2"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/meshes/can.msh",
+      "sha256": "3a0e736201604130d47abe6f93e9173b11b1d49df6e2f7093537a435c061cbb8"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/meshes/cereal.msh",
+      "sha256": "baee1abe4b11299a3cacab3db566273953f6444241c92a32ba3c8dcbf7fe8d5d"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/meshes/milk.msh",
+      "sha256": "92dbdf689a2fc2a46ddf3d5390cac3bde7fba9bfec642e6693acf205a201a40d"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/objects/milk.xml",
+      "sha256": "0573964249549d2058001c546a559ad945ec92ee38fca44fb94701a233bb88b9"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/textures/bread.png",
+      "sha256": "22814a06ae3c7dc097801887e6aec97f830b7368b611cab56d1c4ad5ae57bddc"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/textures/ceramic.png",
+      "sha256": "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/textures/cereal.png",
+      "sha256": "aa0be8e701b41b3a7284bcd1e6e18adb541d007d00b2dbfe69772620bea790c8"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/textures/glass.png",
+      "sha256": "9e12c4e1ed663ba3b690a701626e80189be02228f6d29c985273f15da4de423a"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/textures/light-gray-floor-tile.png",
+      "sha256": "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/textures/light-gray-plaster.png",
+      "sha256": "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/textures/soda.png",
+      "sha256": "2774d29c6c16e1a3b3156e6679897a1695127ec59463d2de1a7ffd7f11b41b4d"
+    },
+    {
+      "path": "engine/rc_engine/assets/robosuite/textures/steel-brushed.png",
+      "sha256": "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/2f140.xml",
+      "sha256": "a3bbb0f65b285766a601317d36dbd3e7b28cdfcc04828cad4fe557a4de088f23"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/LICENSE",
+      "sha256": "3d5edd18d1e22a17666e9bb84270171ed5ac90b192d24e0177fd171708ea2316"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/LICENSE-PICKNIK",
+      "sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/LICENSE-ROBOTIQ-ROS",
+      "sha256": "376150a80f36fc6ca750935fb74f99b6a77b9942f1c6c5bf1d51a2adc853b096"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/VENDORED.md",
+      "sha256": "5ff2ba748fbabedc3bb5410616c6e7515f2b3651b655c65da9e5b27e871a4b23"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/assets/base.stl",
+      "sha256": "74a62de75ae10cf77c60f2c49749b5d11f4c265f8624bbe7697a941fa86f6b3b"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/assets/base_mount.stl",
+      "sha256": "4281e83002a25c20dc07c68b8d77da30a13e9a8401f157f6848ed8287d7cce44"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/assets/coupler.stl",
+      "sha256": "666a92ee075f6f320ffb13b39995a5b374657cee90ded4c52c23ede20a812f34"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/assets/driver.stl",
+      "sha256": "f042edc44ede9773e7cad00f7d7354d0b7c1c6a6353fe897b2ca2e6ac71107fc"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/assets/follower.stl",
+      "sha256": "be21c5e18c901d4747cbc8fa1a2af15dad7173ff701482a8517e33278432bb21"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/assets/pad.stl",
+      "sha256": "c7774b50192512224bb34047b1eba5d062470fb5e1a7a78d6aad1cc6956cc0de"
+    },
+    {
+      "path": "engine/rc_engine/assets/robotiq_2f140/assets/spring_link.stl",
+      "sha256": "d61e9c5304d8015333856e4a26d99e32b695b6ada993253986b1afe8e396ab11"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/VENDORED.md",
+      "sha256": "bb26322e01f8dbd20529b0f791e0cce27b90de6b05c0e7e205f1ddfb372effe3"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/exterior_sky.png",
+      "sha256": "bdd031da255454022d3eaf4d614eba4383bcd48b99a266b7662e8303a98dd7dd"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/aluminium.obj",
+      "sha256": "f6fd2322d00176c2eecf6989f48f44f4c3860ebcbfff26d8b06d22808b605176"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/brass.obj",
+      "sha256": "4d0326f172cece7e82e2e06c18454868e9014790433aa8234abd9253df88bbd3"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/clearglass.obj",
+      "sha256": "537a0f8f8be51ebcc59bea4c85387d6e7cc3d68cfc34b70b7d8550ea9b289e1b"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/concreteedge.obj",
+      "sha256": "420c166fda06a49d68105f1fefc6f200e3c717a0b0173332ed5d054794c31a72"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/galvanized.obj",
+      "sha256": "ae422051e6c8ee3f72660c1662715f43733fc98c32fe904eed132436b4e2738e"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/galvanized.png",
+      "sha256": "5d6862f4117166a50a66e8d3e2e3231098bd57ab2db2befb8be15b0a94f23c21"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/gasket.obj",
+      "sha256": "0696c8a4465534e1e70e0c07ce57acb36c97ec87aa018f5b11cd58f83a2bd9eb"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/industrialsteel_material_001.obj",
+      "sha256": "3a7dc29935cc6821fed4f153e3893c202585edc47e11f1d5620af463bfe63095"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/industrialsteel_material_001.png",
+      "sha256": "147a02ca5a844252dbd50ea473329a0c68d2aab628f72383d11712a35b570226"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/paint.obj",
+      "sha256": "984f8175692566350068e3023c85a9401172408f1d83a4e815de22f0663fcd67"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/paint.png",
+      "sha256": "06c806a9870fc679aa0e26ab51d175785ed708f0a65a4cf14b79f58db5a6e85f"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/perforatedtop_look_88f5a3.obj",
+      "sha256": "a4063172ccbd6c9217767c05b3f057032d10f41c117807909ba9afa08db8dab8"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/perforatedtop_look_ebb8cc.obj",
+      "sha256": "437f1a96a720180dcf6430eff21b3daa3f6243b3ba4e8a857dd3c57ef5e40519"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/perforatedtop_material_001.obj",
+      "sha256": "e0e2420afc6022a745f8cecaba31675148cbb985e789f22e63052ce828971e24"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/perforatedtop_material_001.png",
+      "sha256": "55258f6c022705b19a2ff956c4090db9f371f8af2f635b98d391e2866502e7c7"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/pipered.obj",
+      "sha256": "d096141fcfc70e2524b48cfd8ee33314df23ffb1ba785ca7007514b569784c93"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/redcoupling.obj",
+      "sha256": "278d48cf3ab87bb5805b359a249195ac8c17213b12d5ff49fc5825654db630e4"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/room.json",
+      "sha256": "6a178a833a5a14c66e549897dae114741159f4c6e428467b37ca5b20086be05d"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/safetyblack.obj",
+      "sha256": "68238dab3e3bbf38818475844ffa4fd4da2a896734d1fc579491b13e0a492d40"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/slab.obj",
+      "sha256": "930e7170811634489a0dcf19f6f209c2685dbb31126feb227821ec913ab91752"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/slab.png",
+      "sha256": "d839c8345aabda39cf6b0e26206aaa334dd0da9e7a023aabc0386fc1a59419ec"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/structuralsteel.obj",
+      "sha256": "2798d6d7a1d75fe6548f02adcef6fbca8c71fc6313d25bef7c34fac9c315682d"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/industrial_bay/yellow.obj",
+      "sha256": "85d282ab91154c64172c7215a5a066f6c6aed175929895e09c19ecbe7c8c9a68"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/backing.obj",
+      "sha256": "1ba74779722d49364cfa80ffbc7bde363145021056a5708b2d040bb2f35672ae"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/chair_look_1d4372.obj",
+      "sha256": "168676c407cc9a108883a3203e6b3e913866a0aaec3e133f7d192bcab24de12e"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/chair_look_88f5a3.obj",
+      "sha256": "79f36a4e230064d882adf04ac04c0dfcb0dfc7c88932ad88dc4fe6e26e9be653"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/chair_look_96e332.obj",
+      "sha256": "c1b959758cf64d663be7ba3ed01c3422572169ad5b7af1593a0bb20b47faec53"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/chair_material_001.obj",
+      "sha256": "0849255b8fe826c2d36a11a643dd20525e4bbb6720dbdb517a84050818a3c283"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/chair_material_001.png",
+      "sha256": "a128d4d8a951f3ddf1dfdc6891809c855651e084d69cfc3fe42bec701422e1c9"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/clearglass.obj",
+      "sha256": "a6d98b17e9a3605e15bc7d043f168fc1db662ee186f30f2a9db3d1eb608eecd8"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/covebase.obj",
+      "sha256": "80e7842039f64110f641ddb74f000828001d885eac428924490a91917400fdbf"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/desk_material_001.obj",
+      "sha256": "059e974b2bacc13ecef1b870d197b1d2c3caa76a4e4064b140ed3d35af408e19"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/desk_material_001.png",
+      "sha256": "2ce1284609eaf111bc89ce48e38fdd1c9f928fbacf3cce8ce6c96d537a7edac0"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/doorenamel.obj",
+      "sha256": "df1ece0793918b504bf23326e049d64fe4291c44a22779f1208c2aae3e813317"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/edgehighlight.obj",
+      "sha256": "8cbeff9f887103e7041ce708fc526ea05d7896aaf548bcb1dbb1f78a65026ef4"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/epdm.obj",
+      "sha256": "442a694aacc6240b2bee7009b1793661d106409f801849b3bcc8c4e31c8a8b83"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/frameenamel.obj",
+      "sha256": "f45f0c8fc578f6c9df403f9554e5820434696cdf78aa99b5ff09ba186eed8aa3"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/graphite.obj",
+      "sha256": "b429082eafc88fbe4f3cb868ed9b849f83a99d4e326654f6f82accee106b52fb"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/kickplatesteel.obj",
+      "sha256": "36f502b60827147646cf1edb8ad192a994852a16feb52eea387709550e1778f0"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/looppile.obj",
+      "sha256": "ab42c4ad31125b3cdeb1bca2db437ec98ea38c336d3495662c6ed669a96adfe2"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/looppile.png",
+      "sha256": "6565959fe4b39fd0bbd54b0863347fd39b04e306b0b5339a957181a9a74abcfb"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/outletcover.obj",
+      "sha256": "010f34a5931c27be2ba5b264286119077d4cec01ebbab790ccf3be835eb68ce5"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/outletinsert.obj",
+      "sha256": "2831a036ae657579956e472b63f32276c6dc4ce13701cb8bb62c5d4d44ab7faa"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/outletscrew.obj",
+      "sha256": "754bd76824c6d4835782c30275fb0c5abd3745c5192be0e6414d513166796d9f"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/paint.obj",
+      "sha256": "73f9f83e27978d4960672e25ec877832a9a52e2c7257b76f3675b574991a5b48"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/paint.png",
+      "sha256": "8e73672528ebc5f017fad72e3f8791126c5b3cb713be942c11e2b5ae12f8e9ee"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/room.json",
+      "sha256": "5ac9441f55e574985ff0d38e15fcb6c3eb8237f825f7a83f429addea4fb77d8c"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/satinsteel.obj",
+      "sha256": "b9b9251cec2eb1602bfa977985780af2619a22506c77bf3936fd6ce40acdb56a"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/socketinterior.obj",
+      "sha256": "10c6fad34d6b8749ecf5d167d5a2b041ebc7af396790d7e881837f4a673aa2a2"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/vase_material_001.obj",
+      "sha256": "c7ccd8e29ab2a6f3c95d4394a7d66bb8d5d6846ed20fa39ed4e345ca528dc533"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/vase_material_001.png",
+      "sha256": "93675bf08e223605bdd9861f860bd3ffbebb9f2ed1831e435e7080495a46c2a1"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/vase_vase_visual_000.obj",
+      "sha256": "466440cc4b88d174452691462e3ec16f77c8f6770073a109428ce8c4d0dfde30"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/office/vase_vase_visual_001.obj",
+      "sha256": "4e727521b5aee8f9518136e7ebc11b174edd61ff1ac6277b1ce7cb2f2863b265"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/VENDORED.md",
+      "sha256": "00cbe510fd83fede518c100feee753ab288734a850e09c647bb82641228be6f8"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/pano.obj",
+      "sha256": "6a6d97763602710777d0b7e6c36eae74caa21d19104ca2cb02464d8b8cd37173"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/pano.png",
+      "sha256": "731b5a373980723921fff2e00b1bd06da210ad3968e6379eedf67c6bf29efc94"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/proj_left.obj",
+      "sha256": "ccb476a50dc3d29e3777e946e2eb506f91adf150c56ecfef14aa3f04d6e6fc40"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/proj_left.png",
+      "sha256": "cd249c7476bdaeb576dbf14eb480485efba9fdc27ea25f949c32d5b91ae52efd"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/proj_right.obj",
+      "sha256": "aa24ce1051ee1c9c6554c896a257cb2b099cc40236dab2088dde45ae9a660874"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/proj_right.png",
+      "sha256": "07a39cf9a31794f49edacf043d8527ec86732664fd7fd7c88f61a438d2cd3cfe"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/room.json",
+      "sha256": "ed3b938c7927c064de4b25b102e52b1f33130a33734b1245680c1605270534da"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/scan.obj",
+      "sha256": "c568bae2e7a2acc856224886e1ec7a70b08f3652687fa46ff7af59b33b158539"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/scan.png",
+      "sha256": "7dd03e3a12afe3ee42242516d5a4203fd4d56e38eaa324ef4c87d2f5a44b3553"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/scan2.obj",
+      "sha256": "fa42866c063a7b284d349010408a5d5b909b88b359fbc8a7e4d13ee242936107"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/scan2.png",
+      "sha256": "c267b3a6f66a8464f1e1e27d918690c81120fec56b4a14bafce6f31e8ae8e48e"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/real_cell/shell_floor.obj",
+      "sha256": "e86338a97e40abd8b8dcfab939c86938655771de8916b0713de204bc4f2dba59"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/dado.obj",
+      "sha256": "b2c36d46166942fa8428ef127eca76f48a6be92d5db827261753da0d14c25479"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/dado.png",
+      "sha256": "55bde665599e57cff7f6ad2ae3127ecfb579b68555de6a286f8509bd41ae3384"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/darksteel.obj",
+      "sha256": "758c7cd6b21c54156bac8a1903fc16ceeafc2ce20409d4bbdd6faf8629e255ad"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/enamel.obj",
+      "sha256": "b02c301c297d4d48bd9b7fcd5e153df413b486736ffd26c7324eae64e4303272"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/enamel.png",
+      "sha256": "7227313f157830ef15c933e8186cb55487b5cd5bdae64914413272c730d785ec"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/frame.obj",
+      "sha256": "176f628c731b9662bb7c7b996513f108076c5b4ced8497ab29ee9cf8872c3521"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/glass.obj",
+      "sha256": "fa64c423d2cfe44366eded7e46ca1bf804c510825ea7a760828dff877771527b"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/hardboard.obj",
+      "sha256": "f6588377e9b0adfeaec8f25e756a9731a688f7c1c8b20c1672f802c20686f709"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/hardware.obj",
+      "sha256": "e6c8d05920aba84d20858bb18a9e08ba06236365cc0b8cbf3c617bc8dfaa3044"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/insulator.obj",
+      "sha256": "00be1af5bb14751c1686a8127fc6e618c839a5bef5683e1451af2928f3f0405b"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/joint.obj",
+      "sha256": "36b55b0bc3bf08bcd30aafb5f7f46f6a7d3a5276ba0eeaedee248c6154c863da"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/plaster.obj",
+      "sha256": "b950861f067225b706ca07da9e9c41900adc349910e1b447fdcd282d56125cd2"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/plaster.png",
+      "sha256": "8e087c1f6524da1a7967e5a08473ef51698331223178b6e32925601b61e3063f"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/room.json",
+      "sha256": "ca32712248d3d893286dd87ac8859bb0a1660b62f0e53c0beccfbf21681386a3"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/slab.obj",
+      "sha256": "f2d68e0cb17dfeb09947579fd1094d01da6c388acff88d9145bada11c05ddae4"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/slab.png",
+      "sha256": "bd233f6064044847e98ec6f4f89869b4cb0bef905a3cdbae13a568a1de539ee5"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/stool_material_001.obj",
+      "sha256": "5f91d2b1409b559e30a3db3d81a185dcff0d368da4a73278a61244144b3bb58b"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/stool_material_001.png",
+      "sha256": "eca6e11a9b75b0fb7189294674fa7f702f623b660ee2baa962b8855fcb7413f2"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/workbench_material_001.obj",
+      "sha256": "4d076d4410c5289d76a13943045d9b920233bac642b6fe202aa1b14360a1b472"
+    },
+    {
+      "path": "engine/rc_engine/assets/rooms/workshop/workbench_material_001.png",
+      "sha256": "76f81643b84efa767c2aea03d9ccfa0c52c7ec208a90d71b5950e7b9abc4d492"
+    },
+    {
+      "path": "engine/rc_engine/assets/tabletop/VENDORED.md",
+      "sha256": "7c82e4403a25c24386836d5d75cbd93bdb15f0e4a5e9bd9640d886fcbb593e43"
+    },
+    {
+      "path": "engine/rc_engine/assets/tabletop/bake_workshop.py",
+      "sha256": "3817f5c89b0a9476ceb2c2d87b3f67175378f7362de02e1ad5cb43303d2b5cbf"
+    },
+    {
+      "path": "engine/rc_engine/assets/tabletop/workshop_sky.png",
+      "sha256": "33a90bf8723b53100e9a45d4dc5b77ceef99d75c13723006959cc86ac54a3daa"
+    },
+    {
+      "path": "engine/rc_engine/assets/tasks/bolt_and_nut_to_fixture.json",
+      "sha256": "d69d9d41a0994271fc98f0dc4a9132803c9dda83091f50073003040450d5bedd"
+    },
+    {
+      "path": "engine/rc_engine/assets/tasks/bolt_to_tray.json",
+      "sha256": "af801371214d176e4479d105e781e424f59ba02dabdc89e7099e2d9977fc5e35"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/LICENSE",
+      "sha256": "143077f9f6a8de5a99f78c2c2472801fb53cf240277ef661642f079b9acdfff8"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/VENDORED.md",
+      "sha256": "e578fa4708b86df2971d0dd2446695c6d8ca3e8d01ef7ee7f5b6d8e491cd5f7c"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/base.stl",
+      "sha256": "8a214f3f650e703fa081bd4bd8b1caeb0667598bec22d8b0e572efb97d06e957"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/base_visual_black.obj",
+      "sha256": "1a32271a84f3e3f8d50e8a5fbbd933512eb3b8ecb38305cde9d8189d71711933"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/base_visual_jointgrey.obj",
+      "sha256": "5c6a9af29708e6922697dcb12de5976e2619d2859095e2f2ae9ea66b93975262"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/forearm.stl",
+      "sha256": "7005ed835336ec03ce6a299a356c774bfe2ba989051e37b2a66406173dcb3c96"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/forearm_visual_black.obj",
+      "sha256": "711d22ae45ac8e963c06859499b1568141eb2a0f014a6a8edfe1b2c6957e93e8"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/forearm_visual_jointgrey.obj",
+      "sha256": "73afa47bd1d4e8d2f199483ad50bbd02922acfc3b8d924a1de7474ee74c9441f"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/forearm_visual_linkgrey.obj",
+      "sha256": "ba57940d0ee9c472972cc2a70eb7fea8aeb91f55caa763682f3c6b0ed539704f"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/forearm_visual_urblue.obj",
+      "sha256": "7414a98435940236771b5e981a78630232ec2481dcddd16765676888f1803a74"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/shoulder.stl",
+      "sha256": "3f7c5f7ee742cf2d57130829be9f20b25625b3513d676ac5e20ca46ae84fd528"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/shoulder_visual_black.obj",
+      "sha256": "81f765a4f722cfb1efde07aff77df966a19f9e92920f84e7590cede06afa0669"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/shoulder_visual_jointgrey.obj",
+      "sha256": "3a8c2fc45c0f359a1cf172c443cb9d57567219a83ac28bf958f298e3c33d6546"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/shoulder_visual_urblue.obj",
+      "sha256": "53dd7b7718f6527fab8a3d0a7947358d356335a0d9af4e1b4e679ad2c853f334"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/upperarm.stl",
+      "sha256": "663a935951c802b1c16ad7478e7ce754b2d48efb828bbe5d3915fb6bb51cd7db"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/upperarm_visual_black.obj",
+      "sha256": "94e3c09d6622447f296b93392439e1a631b326b88d0612e7939f90052f0a30c2"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/upperarm_visual_jointgrey.obj",
+      "sha256": "a144b1a32fef78f6545b86f0b0e8879fc0f9d061d7820f3b27359d8fd5ccf6b5"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/upperarm_visual_linkgrey.obj",
+      "sha256": "10ed0123f33ff973cf35d2adbc367215835f022923a248169dfbe0f8940485ed"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/upperarm_visual_urblue.obj",
+      "sha256": "786afb6910f32d5871bc2f85922fa7bc3a3a11b053ad76a0387f4fb0b2dea8f5"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist1.stl",
+      "sha256": "1408c3a0a29385fefe30ed44fceca56d2254f51ea93c75c404976816992324cc"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist1_visual_black.obj",
+      "sha256": "624c27ba560a972d87d7e2454e4aaefb5938d739fbaedd2bd1c119fe0169a097"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist1_visual_jointgrey.obj",
+      "sha256": "55fcd78df30f08788172679dcb204ccb996f8bcf4f1a758c5037fb9a60bf1cf0"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist1_visual_urblue.obj",
+      "sha256": "1ff2d093c558b3fc45e4b20b26af909e2c6a11201fa099d53137ab2506d3b4af"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist2.stl",
+      "sha256": "4b9e74eab991af3dc9d38c3dfaad2c5bc69591fadc855f7966627ba4d0956579"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist2_visual_black.obj",
+      "sha256": "71f04b0915994120882faf13ca85861ffa7e1b0fc67b376c717a799cc4b63089"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist2_visual_jointgrey.obj",
+      "sha256": "0c6b34e7d9b072566012fcf7002a2f78e8663e79e77c639d1f24bff57d6e0eaa"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist2_visual_urblue.obj",
+      "sha256": "09852c285047e748741998eaeecf5fb3b245b2ae7fb11a35381913ed5da08ad6"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist3.stl",
+      "sha256": "7038904dd03dfea56212191ac61d26746b379dbddfd517b905e13c01e1c12e6a"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/assets/wrist3_visual_linkgrey.obj",
+      "sha256": "bbd82901f1c3f5b9967850a88917a5211e64ae1bf224f883988364f5ea7274bc"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/convert_visuals.py",
+      "sha256": "48c0a62222c13deed825e88cfe3a724affd006bae42cd810c5b1f4905a2c336d"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/ur12e.urdf",
+      "sha256": "40fcea921bb2128bf86ed6ac133c5060e037ba6099fd8f112a890bc9047c188e"
+    },
+    {
+      "path": "engine/rc_engine/assets/ur12e/ur12e.xml",
+      "sha256": "174853e9af9560cf645aaee067a2af547bc5dcd9c59cf35f988d830738b45337"
+    },
+    {
+      "path": "engine/rc_engine/assets/variation/public.json",
+      "sha256": "6955b2692e1768effa1455be218bd9ce3d3ffbb976cc73d0d1626c9757659f46"
+    },
+    {
+      "path": "engine/rc_engine/assets/wrist_mount/Bracket_G336_M3.stl",
+      "sha256": "30377de429fa12896e657a7cf7547ac63e7c665a393cb7bd590d36068b6474b4"
+    },
+    {
+      "path": "engine/rc_engine/assets/wrist_mount/VENDORED.md",
+      "sha256": "d235ec57967e5ab3555379a169f50a4e4f76c5986536b40d19fc073cf6aafb98"
+    },
+    {
+      "path": "engine/rc_engine/build_id.py",
+      "sha256": "91d400238b2e47544031e7641f3795a49732029331d477ad052183ae9d4de1c1"
+    },
+    {
+      "path": "engine/rc_engine/cameras.py",
+      "sha256": "427bf10406397eee7d257be48252d4652bb2d2b8a345f9654a4b090c1a85887a"
+    },
+    {
+      "path": "engine/rc_engine/cell.py",
+      "sha256": "3472329f072927d2c7b4953650bd9db3ad817bd5fd90b521d2fefd8eb2f5a98c"
+    },
+    {
+      "path": "engine/rc_engine/embodiment.py",
+      "sha256": "4f0529f269b54efbe2e9d4929347f3a4e7ff2dc43f664e9c3b1f68a603304b3c"
+    },
+    {
+      "path": "engine/rc_engine/env.py",
+      "sha256": "8e4d79082987a122c32b1cb9a7253be78dd97c40eb2af6e6e5d47d8ff0441a87"
+    },
+    {
+      "path": "engine/rc_engine/episode.py",
+      "sha256": "db1d4f114b428d13eea8c9465dd960ce6bbb3709a94e11cacae88c405878f756"
+    },
+    {
+      "path": "engine/rc_engine/packs.py",
+      "sha256": "76e9366f75f26b456843ab69a0ce499a9fa4123b378d199d31f9afe7c5bf6944"
+    },
+    {
+      "path": "engine/rc_engine/preview.py",
+      "sha256": "ded8f05e9821fbd215366b2319f1b8b173a6f4a02d428c8eef3c4bbdf95db3ee"
+    },
+    {
+      "path": "engine/rc_engine/preview_export.py",
+      "sha256": "9f2f5b0f8dffbaf0070d47953e3487efb55174b4504449427cd9c45c02ec8a5d"
+    },
+    {
+      "path": "engine/rc_engine/schema.py",
+      "sha256": "0bbb3e586572d8a05a2d8a035fc190d4be8c9a5e29ed7fec0bdce99ced773b64"
+    },
+    {
+      "path": "engine/rc_engine/score.py",
+      "sha256": "63b46987b45f570d8c520bf159e83196c4af4ef34ddc2cdd193999ab95157e9f"
+    },
+    {
+      "path": "engine/rc_engine/server.py",
+      "sha256": "e4565de7eafed124d91fcef2a5f2343a7d41e89926e6dcfbae235253bff80afd"
+    },
+    {
+      "path": "engine/rc_engine/tasks/__init__.py",
+      "sha256": "d19141ed4c57a29e4d4550c65cd8545dea8f741bf1f92e7d00c292c71f187330"
+    },
+    {
+      "path": "engine/rc_engine/tasks/bench.py",
+      "sha256": "a1b0ab678da14214ffd29a07dbf87dc1bb125ebbf1bb7c9b23d04ac4451c09d6"
+    },
+    {
+      "path": "engine/rc_engine/tasks/cups.py",
+      "sha256": "0e130fd57e0db1f7ffcfe6c3c947848da202114280341802e6980824f748ef36"
+    },
+    {
+      "path": "engine/rc_engine/tasks/dummy.py",
+      "sha256": "5295c01e46e7e2b8bac21856573c25384b13d97ccdd27d42727039fdc03d58ea"
+    },
+    {
+      "path": "engine/rc_engine/tasks/fixture.py",
+      "sha256": "6a6e75733d6b9d50363b1afb5db51767ba4ff92bfdf0ee577ddc924897bd18e4"
+    },
+    {
+      "path": "engine/rc_engine/tasks/placeholder.py",
+      "sha256": "e598bf5282a89bdcaa2759c0f5b564af6fb0f165d87498d153fed4bcdd962122"
+    },
+    {
+      "path": "engine/rc_engine/tasks/rooms.py",
+      "sha256": "8b4e2d3c7085ce47c439631c0298874929907997bf237641bd719731fd6b72f3"
+    },
+    {
+      "path": "engine/rc_engine/tasks/tabletop.py",
+      "sha256": "18223ef899f9d1bdd0c8d9df331008c5797f8da9a1c75840a4b477d132618658"
+    },
+    {
+      "path": "engine/rc_engine/tasks/variation.py",
+      "sha256": "c0a06bb448065385840b6b00eb0e1cbbe3acac3a2b52f02fca71406c59bfa301"
+    },
+    {
+      "path": "engine/uv.lock",
+      "sha256": "127c8fa9b70ff84d1aff4c0008c981c83edce80c09a38ee6774e608cbea01e2a"
+    },
+    {
+      "path": "runner/.python-version",
+      "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93"
+    },
+    {
+      "path": "runner/pyproject.toml",
+      "sha256": "4f526025daf4f450b2cd1ccdfec31465c123aa0e17f99100c4b022dc01851197"
+    },
+    {
+      "path": "runner/rc_runner/__init__.py",
+      "sha256": "2b4268b0b8462460175d4c505bf54b909f8e653a69b58b753937096486482622"
+    },
+    {
+      "path": "runner/rc_runner/docker_driver.py",
+      "sha256": "24f6d362159582b8914ecf3bf77ec7d7bd11f614f98c1fdf97dad31781ce900f"
+    },
+    {
+      "path": "runner/rc_runner/engine_client.py",
+      "sha256": "f5e81d13cd2b30d3ef1d116db56c8271d7a56ab2c4da97961481cc17a62607e7"
+    },
+    {
+      "path": "runner/rc_runner/episode.py",
+      "sha256": "cfdac21cb373dedf9737a4da35f55f21c623a9be2c05e25f3a83bbd7c5367eee"
+    },
+    {
+      "path": "runner/rc_runner/errors.py",
+      "sha256": "286072ae0bc576f3c96cb7794b0c51adbfe5f764ea451284143d9e96b1a49ecd"
+    },
+    {
+      "path": "runner/rc_runner/journal.py",
+      "sha256": "6b216ae37f0a56f5053fd4c325bfffd8cc6261ad67f2c8355b9b470ed42401b9"
+    },
+    {
+      "path": "runner/rc_runner/judged_plan.py",
+      "sha256": "bd3f930fd52665dcc52dea7afb34e9d9de5a7e34c747c18d60574c46357ed61d"
+    },
+    {
+      "path": "runner/rc_runner/launch.py",
+      "sha256": "43f46c589bf996c4b01223fe05d3de8cad0b6244a79765d7d6a2c66d5f3177f5"
+    },
+    {
+      "path": "runner/rc_runner/memwatch.py",
+      "sha256": "98cec1a62c7567447b26578f0d9120b2fc5962ad7d617194256103b482cb43ba"
+    },
+    {
+      "path": "runner/rc_runner/motion.py",
+      "sha256": "53c557cdd638f2874b519321acdf40037d55da2de9baeed61725c56f119c6a7e"
+    },
+    {
+      "path": "runner/rc_runner/policy_client.py",
+      "sha256": "bcf2414dba00a056e3c7624b91c6015dbc9242c725ea6b8ae4f747fd7939fe72"
+    },
+    {
+      "path": "runner/rc_runner/policy_limits.py",
+      "sha256": "695e08b499ef3c4ee14934c7392cf16a9e05276c143e43c88bce923f13918b5c"
+    },
+    {
+      "path": "runner/rc_runner/practice.py",
+      "sha256": "ca9a6ad867ae3e5f1dc76fa6d2639157dcc0d61dde5cc08a352078859cc257ed"
+    },
+    {
+      "path": "runner/rc_runner/scoring.py",
+      "sha256": "5f9dddf46207abb68e8ef9f131651bd197c798b17e3f9063c3ca315a3b4c36af"
+    },
+    {
+      "path": "runner/uv.lock",
+      "sha256": "e44bb625736b072de0581faa86eb787227d788c257407e4736e70d6471f4b866"
+    },
+    {
+      "path": "practice/__init__.py",
+      "sha256": "e16b4ecc2625af2f6ceaccd93a05eac0efd7d4a37a19b65bdae19893cda5d6d1"
+    },
+    {
+      "path": "practice/__main__.py",
+      "sha256": "13a1a5b340cdcfc1902b62be90e508c7c71886000d5bf087e7854aadf09fb35e"
+    },
+    {
+      "path": "practice/checks_run.py",
+      "sha256": "3027734ea33d224b2c34de68b1d497c760f9efbc9d6f035e35ec2b3f60850a2d"
+    },
+    {
+      "path": "practice/cli.py",
+      "sha256": "ed5de59d0528011bb59ee8bc8af0eb276afe5133caf5c329a860f45325bf00ef"
+    },
+    {
+      "path": "practice/hints.py",
+      "sha256": "0f6b96e797f104a375efc3c1c31edcbca39d715cec532fa57afc41259524f86e"
+    },
+    {
+      "path": "practice/launcher.py",
+      "sha256": "0c59a06372a06632e13aba070b990803072c74a12b316c50c64b9cadfa5836d2"
+    },
+    {
+      "path": "practice/provenance.py",
+      "sha256": "73be43119720ff9e41abbd07d35e69b69ffa2dec51aa525bf820f78971b52dc3"
+    },
+    {
+      "path": "practice/resources.py",
+      "sha256": "df0a80682ab9b0e4b201ce5217204dee015b7f424537a1a699020563ffcdf66a"
+    },
+    {
+      "path": "checks/rc_checks/pyproject.toml",
+      "sha256": "424da0837bc80c369883184a97df09ea7a3f9ace329e218dbb5d584f82715dfd"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/__init__.py",
+      "sha256": "496333da52ac4d45ac18bb54b8c2a18868831b0125f5c9962c710adeac4bbb6d"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/__main__.py",
+      "sha256": "a95f5e2f68501bfb837e396cacabf2fae71eab4c6ce3b7a3d5b05dc58a1bb937"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/_native.py",
+      "sha256": "4403ead8c95634fab384eb34a9486943abfb6c6c2ab790fbedaf34a9193747aa"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/_release_fallback.json",
+      "sha256": "7d2ed7f9fd8b87c04c23f98166206bb5c1969777581f011cb88b65086d7df9e8"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/dtypes.py",
+      "sha256": "2ebee8fe6b4b8c007fc1097ed62872f70fbba86603675c7fbe16ff2318af33e9"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/findings.py",
+      "sha256": "1f6112855d2cc42c8dec166ee5c922b1c58600ba9f46350d5c034e016279a8f6"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/hashing.py",
+      "sha256": "489d2682f5004f77199b7c5d6837818a7661d35bea32e968095e4bef0a95fe49"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/hints.py",
+      "sha256": "c00c7fce9dfcf810fc455ce94679443f218b70ebca748f89fb86cfeba83a4ff2"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/imports.py",
+      "sha256": "9b9884ae3da595b6845fa7947a7d8c406c45d3868112b452150b2d8f0cc496a4"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/release.py",
+      "sha256": "a8398d7e39d09888424bf762185320e043718bda6f279d4dfec3bd4b63587527"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/repo.py",
+      "sha256": "4f03e76eefd46dabc633c6ac2a6edebc8c8962ed6af91932fbbf513ceaa83728"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/signatures.py",
+      "sha256": "711ce60bef295a471d81bbe4f4a727d15a2b4eb9a084a91f0ca5ebc5f61abfe7"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/snapshot.py",
+      "sha256": "a67a56e1e67c81185baafdde98d75344f4a28e77e692f6ee8655eaab98a951da"
+    },
+    {
+      "path": "checks/rc_checks/rc_checks/types.py",
+      "sha256": "ce959cbaecdc03c964c6238d40232cece0d023260306120c1b0845acf80086d2"
+    },
+    {
+      "path": "runtime/locks/requirements.amd64.txt",
+      "sha256": "02697ba053c0208eb6c275c713e14390dc14da1e6b4971affaf70d5951d0f436"
+    },
+    {
+      "path": "runtime/locks/requirements.arm64.txt",
+      "sha256": "4ea4af9383115e05e8f259b7282841ed322bbec59fd185e205d22a7bd81e9f12"
+    },
+    {
+      "path": "runtime/locks/requirements.natten.txt",
+      "sha256": "d3637ec935f15242960192a0f290a7db406c7443558d8b9a32f3c7352a3c6dec"
+    },
+    {
+      "path": "runtime/numeric_formats.json",
+      "sha256": "85ca6ab90d8013ac5a421fe6456210282c530048de876756bd2caa827459f482"
+    },
+    {
+      "path": "runtime/release.json",
+      "sha256": "8769968e2581d0870ac0db0c5ed7cc15526cec0919071f1f060a08fe8c8942df"
+    },
+    {
+      "path": "rc_sdk/__init__.py",
+      "sha256": "720910294f5c73927a7128fa9c74ed01d9e6b321919d3158575e123292f373b8"
+    },
+    {
+      "path": "rc_sdk/__main__.py",
+      "sha256": "daba1edec3395726da264293ebcc49e0165a428c6547b8f3bb601f1f61c649e0"
+    },
+    {
+      "path": "rc_sdk/contract.py",
+      "sha256": "c54299582a540ed4eb3441a7363d7a99ee97502e5b9e7b4ab6f62da761c222b1"
+    },
+    {
+      "path": "rc_sdk/policy.py",
+      "sha256": "8297f5184adfb1c40b0b36711fc7fb4ce8e041197f92d8d85ca7fd0d791555f2"
+    },
+    {
+      "path": "rc_sdk/server.py",
+      "sha256": "28b4ba407eaf3db2615df59580f17227db45f0080dc817773ac8f3492b8a7998"
+    },
+    {
+      "path": "rc_sdk/transport.py",
+      "sha256": "03d36eb23a4f266872552a6a3647dd8641213b2bd548de1cc50c594bc929e968"
+    }
+  ]
+}

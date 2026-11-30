@@ -1,0 +1,42 @@
+CAP third-party notices
+=======================
+
+CAP policy code and project integration are provided under the root MIT LICENSE.
+The router originated in the Stephen's children team submission; this release
+publishes it with the CAP policy under that license at the team's request.
+
+Reality Check contestant pack
+-----------------------------
+engine/, runner/, practice/, checks/, runtime/, rc_sdk/, docs/api.md,
+docs/{RULES,PRACTICE,SUBMIT,KNOWN-ISSUES}.md and the offline selftest/sample
+observations originate in reality-check-contestant-pack.zip distributed for
+AI Engine Reality Check 2026. Credit: the Reality Check organizers and
+contributors (https://github.com/lucasucal/reality-check-contestants).
+The SDK is relocated to an importable top-level rc_sdk/ package; the selftest's
+paths and documentation links are adapted to this layout. Native launch/server
+scripts are CAP additions.
+The pack contains no single blanket LICENSE for its Python code. The CAP MIT
+license does not replace upstream terms or grant new rights over third-party
+content. See the original distribution and the asset-specific notices below.
+
+Simulator assets (all original license and attribution files retained)
+--------------------------------------------------------------------
+- engine/rc_engine/assets/ur12e/{LICENSE,VENDORED.md}
+- engine/rc_engine/assets/robotiq_2f140/{LICENSE,LICENSE-PICKNIK,
+  LICENSE-ROBOTIQ-ROS,VENDORED.md}
+- engine/rc_engine/assets/robosuite/{LICENSE,VENDORED.md}
+- engine/rc_engine/assets/{fasteners,fixture,tabletop,wrist_mount}/VENDORED.md
+- engine/rc_engine/assets/rooms/VENDORED.md
+- engine/rc_engine/assets/rooms/real_cell/VENDORED.md
+
+SimReady Hardware/room assets: Kaedim / Project Sim, CC BY 4.0, as recorded
+in their VENDORED.md files. Other meshes and calibrated cell assets retain
+their individual notices; consult those files for exact sources and changes.
+
+Model weights and dependencies
+-------------------------------
+Weights are not included in Git. Zzc66/sc-combo and ZIDONG25/CAP-v4 carry their
+own model cards and licenses. Qwen3-4B is from the Qwen team; its upstream
+license and metadata remain in the downloaded snapshot. Python dependencies
+(including PyTorch, Transformers, timm, Ultralytics, OpenCV and MuJoCo) are
+installed separately and remain under their own licenses.

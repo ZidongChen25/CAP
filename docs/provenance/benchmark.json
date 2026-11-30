@@ -1,0 +1,23 @@
+{
+  "id": "zidong-lock-9739",
+  "scored_at": "2026-11-29T12:14+00:00",
+  "total": 97.39,
+  "scores": {
+    "bolt_to_tray": 111.57,
+    "bolt_and_nut_to_fixture": 91.82,
+    "hidden_1": 92.81,
+    "hidden_2": 102.38,
+    "hidden_3": 101.65,
+    "hidden_4": 86.95
+  },
+  "route": {
+    "3": "B",
+    "*": "B13"
+  },
+  "code": "https://github.com/ZidongChen25/h5z-29m7@42159b3b6576586d94a93db6be661a2c2a4282cd",
+  "weights": "Zzc66/sc-combo@6069ba390f2ef8a10a7d2a0b4bff56e0b5b59a1d",
+  "record_source": "Team results/platform.json at 5d7347aae39e06b7324f432b23703303fc2fc157",
+  "run_id": 390,
+  "run_id_source": "Team release brief",
+  "episode_completion": "24/24; 0 protective stops; 0 joint clamps (team release brief; full official episode logs are not included)"
+}

@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "findings": [
+    {
+      "code": "dependencies_ignored",
+      "severity": "warn",
+      "path": "environment.yml",
+      "message": "environment.yml, requirements-policy.txt declare dependencies, but nothing is ever installed from your repository: the judged image has a fixed package set and these files are ignored. Check your imports against the supported-package list in contestants/SUBMIT.md (section \"You submit Python source only; nothing is installed\"); to get a package added, ask the organizers."
+    },
+    {
+      "code": "flash_attention_requested",
+      "severity": "warn",
+      "path": "checks/rc_checks/rc_checks/hints.py",
+      "message": "Your code requests flash-attention: 'flash_attention_2' (checks/rc_checks/rc_checks/hints.py:21), 'flash_attention_3' (checks/rc_checks/rc_checks/hints.py:21). flash-attn is not installed in the judged image, so the model fails to load (ImportError). Use attn_implementation=\"sdpa\" (same results); see \"flash-attention to PyTorch SDPA\" in contestants/SUBMIT.md."
+    },
+    {
+      "code": "import_unresolved",
+      "severity": "warn",
+      "path": null,
+      "message": "Your code imports modules that are neither installed in the judged image nor provided by your repository: text2d (engine/rc_engine/assets/fixture/source/build_fixture.py:19). Nothing is installed from your repository, so an unguarded import fails when the policy loads (ModuleNotFoundError, known issue KSI-019). See the supported-package list in contestants/SUBMIT.md (section \"You submit Python source only; nothing is installed\"); copy pure-Python code into your repository under your own name, guard optional imports with try/except ImportError, or ask the organizers to add a package."
+    }
+  ]
+}

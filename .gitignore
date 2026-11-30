@@ -1,0 +1,25 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+.pytest_cache/
+.ruff_cache/
+# Model snapshots and generated results
+weights/
+weights-*/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+.cache/
+runs/
+outputs/
+submission-export/
+# Local state
+.DS_Store
+.env
+.env.*
+*.log

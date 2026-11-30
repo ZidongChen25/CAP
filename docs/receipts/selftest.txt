@@ -1,0 +1,15 @@
+Selected exact status lines from the GPU selftest (full log retained with release task receipts).
+
+PASS manifest.json is valid (model link is supplied in the dashboard; weights not downloaded)
+PASS router:RouterPolicy imported (rc_runtime not importable here, so with importlib only; `python -I -m rc_runtime --selfcheck` in the image runs the loader checks)
+[router] loaded ['B', 'B13']; route {'3': 'B'}, default B13; A language check off
+PASS load() in 15.5 s, act() in 206 ms on a step-0 observation: valid action_chunk (16 actions)
+PASS /healthz 200 {} immediately (after 13 ms, pre-weights)
+PASS /readyz not-ready before load, contract v0, schema_version 3, capabilities
+PASS /readyz flips ready after load() completes
+PASS /act echoes episode_id/step verbatim (body + X-RC-* headers) + action
+PASS malformed /act (missing step) -> 400 with readable message
+PASS /act rejects schema v2 and incomplete goal views
+PASS a failed load() stays not-ready and exposes only a bounded error
+10 passed · 0 skipped · 0 notes
+ALL PASS
